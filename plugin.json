@@ -1,10 +1,11 @@
 {
     "name": "UserConsole",
     "description": "Use the console to manage users, like adding users, reset password etc.",
-    "version": "5.0.9",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.14.1,<6.0.0-b1"
+        "php": ">=8.1.0",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1"
     },
     "authors": [
         {
