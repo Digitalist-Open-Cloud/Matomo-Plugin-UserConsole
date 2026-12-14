@@ -1,0 +1,44 @@
+publiccodeYmlVersion: "0"
+
+name: "User Console"
+url: "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-UserConsole"
+platforms:
+  - web
+categories:
+  - it-management
+  - identity-management
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Manage the users of Matomo from the command line: create, invite, delete and list users, set access and reset passwords."
+    longDescription: |
+      User Console is a plugin for Matomo that adds console commands for user management, so
+      that it can be scripted and automated. Create, invite, update, delete, list and show
+      users, set their access to websites, give and remove super user access, reset passwords
+      and log users out.
+    features:
+      - "Create, invite, update and delete users"
+      - "Set access to websites"
+      - "Give and remove super user access"
+      - "Reset passwords and log users out"
+      - "List and show users"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
